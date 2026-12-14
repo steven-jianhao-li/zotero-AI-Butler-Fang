@@ -1,7 +1,7 @@
 {
   "repository": "steven-jianhao-li/zotero-AI-Butler-Fang",
-  "updatedAt": "2026-12-13T21:56:25.523Z",
-  "totalDownloads": 71,
+  "updatedAt": "2026-12-14T14:30:02.962Z",
+  "totalDownloads": 72,
   "releaseCount": 8,
   "assetCount": 7,
   "releases": [
@@ -12,7 +12,7 @@
         {
           "id": 681893424,
           "name": "zotero-ai-butler-fang.xpi",
-          "downloads": 61
+          "downloads": 62
         }
       ]
     },
